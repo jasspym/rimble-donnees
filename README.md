@@ -63,4 +63,4 @@ MIT. Copyright (c) 2016 Hermit Dave.
 
 ---
 
-Une question : <contact@jasspym.com>
+Une question : <contact@jasspymstudio.com>
