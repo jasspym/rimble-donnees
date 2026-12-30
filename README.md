@@ -37,12 +37,22 @@ transcription du Wiktionnaire porte l'accent *et* les syllabes.
 
 ## Ce que ces fichiers contiennent
 
-Aucun mot n'a été ajouté à aucune source. Pour chaque langue : les formes
+Des mots courants absents des sources ont été ajoutés, et des transcriptions
+corrigées, après une relecture mot à mot (décembre 2026). Les mots ajoutés sont
+listés à part, dans le champ `ajoutees` de chaque famille ; les rimes admises par
+tolérance (deux prononciations d'usage) sont dans `tolerees`. Pour chaque langue : les formes
 retenues, groupées par famille de rimes, avec l'étiquette affichée par le jeu,
 un niveau de difficulté et un drapeau « mot courant ». La rime est **calculée**
-depuis la colonne phonémique de la source, jamais depuis l'orthographe.
+depuis la colonne phonémique de la source ; pour les mots ajoutés, qui n'en ont
+pas, la prononciation est déduite par règle ou saisie à la main.
 
 Les colonnes des sources dont le jeu ne se sert pas ne sont pas reproduites.
+
+## Versions
+
+Les fichiers à la racine sont les plus récents (30 décembre 2026) ; ils
+accompagneront la prochaine mise à jour du jeu. Ceux qu'embarque la version 1.2,
+actuellement distribuée, restent dans [`versions/1.2/`](versions/1.2/).
 
 ## Attributions
 
